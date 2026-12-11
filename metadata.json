@@ -1,0 +1,8 @@
+{
+  "name": "Remix FixMate - Professional Home Services Platform",
+  "description": "Connect with verified local professionals for plumbing, electrical, carpentry, AC repair, home cleaning, appliances, and more with instant quotes, secure booking, and warranty protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
